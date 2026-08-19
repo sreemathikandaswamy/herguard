@@ -1,31 +1,52 @@
 :root {
-  --blue: #4f46e5;
-  --purple: #7c3aed;
-  --violet: #a855f7;
-  --gradient: linear-gradient(135deg, #4f46e5, #7c3aed 50%, #a855f7);
-  --bg: #eef2ff;
-  --bg-dark: #0f172a;
-  --white: #ffffff;
-  --text: #1e1b4b;
-  --muted: #64748b;
-  --border: rgba(79, 70, 229, 0.15);
-  --glass: rgba(255, 255, 255, 0.72);
-  --glass-dark: rgba(15, 23, 42, 0.75);
-  --shadow: 0 8px 32px rgba(79, 70, 229, 0.12);
-  --radius: 16px;
-  --radius-sm: 10px;
-  --sos: #ef4444;
-  --green: #22c55e;
-  --yellow: #eab308;
+  /* Brand */
+  --primary: #14532d;        /* Deep Forest Green */
+  --primary-light: #166534;
+  --primary-muted: #dcfce7;
+  --accent: #d97706;         /* Warm Amber/Gold */
+  --accent-hover: #b45309;
+  --accent-soft: #fef9c3;
+
+  /* Backgrounds */
+  --bg: #fafaf8;             /* Warm Off-White (like aged paper) */
+  --bg-alt: #ffffff;
+  --bg-muted: #f4f4f2;
+  --bg-dark: #0c1a10;
+
+  /* Text */
+  --text: #1c1c1a;
+  --muted: #6b7280;
+  --muted-light: #9ca3af;
+
+  /* UI */
+  --border: #e4e4df;
+  --border-focus: #14532d;
+  --shadow-sm: 0 1px 3px rgba(0,0,0,0.06), 0 1px 2px rgba(0,0,0,0.04);
+  --shadow: 0 4px 16px rgba(0,0,0,0.07), 0 2px 6px rgba(0,0,0,0.04);
+  --shadow-lg: 0 12px 40px rgba(0,0,0,0.1);
+
+  /* Radii */
+  --radius: 8px;
+  --radius-sm: 4px;
+  --radius-lg: 16px;
+
+  /* Semantic */
+  --sos: #dc2626;
+  --green: #16a34a;
+  --yellow: #d97706;
+
   --sidebar-w: 260px;
   --font: 'Inter', sans-serif;
   --logo: 'Playfair Display', serif;
 }
 
 body.dark {
-  --bg: #0f172a;
-  --text: #e2e8f0;
-  --muted: #94a3b8;
-  --glass: rgba(30, 41, 59, 0.85);
-  --border: rgba(148, 163, 184, 0.15);
+  --bg: #0c1a10;
+  --bg-alt: #14532d1a;
+  --bg-muted: #1a2e1e;
+  --text: #f0fdf4;
+  --muted: #86efac;
+  --border: #166534;
+  --border-focus: #4ade80;
+  --shadow: 0 4px 16px rgba(0,0,0,0.3);
 }

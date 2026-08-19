@@ -1,4 +1,5 @@
-import { Routes, Route, Navigate } from 'react-router-dom';
+import { useEffect } from 'react';
+import { Routes, Route, Navigate, useLocation } from 'react-router-dom';
 import ProtectedRoute from './components/common/ProtectedRoute';
 import DashboardLayout from "./components/common/layout/DashboardLayout";
 import AuthLayout from "./components/common/layout/AuthLayout";
@@ -17,11 +18,33 @@ import ReportIncident from './pages/dashboard/ReportIncident';
 import EmergencyContacts from './pages/dashboard/EmergencyContacts';
 import Profile from './pages/dashboard/Profile';
 import Settings from './pages/dashboard/Settings';
+import FeaturesPage from './pages/FeaturesPage';
+import MissionPage from './pages/MissionPage';
+import PrivacyPage from './pages/PrivacyPage';
+import TermsPage from './pages/TermsPage';
+import ContactPage from './pages/ContactPage';
+
+function ScrollToTop() {
+  const { pathname } = useLocation();
+
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [pathname]);
+
+  return null;
+}
 
 export default function App() {
   return (
-    <Routes>
+    <>
+      <ScrollToTop />
+      <Routes>
       <Route path="/" element={<Landing />} />
+      <Route path="/features" element={<FeaturesPage />} />
+      <Route path="/mission" element={<MissionPage />} />
+      <Route path="/privacy" element={<PrivacyPage />} />
+      <Route path="/terms" element={<TermsPage />} />
+      <Route path="/contact" element={<ContactPage />} />
       <Route element={<AuthLayout />}>
         <Route path="/login" element={<Login />} />
         <Route path="/signup" element={<Signup />} />
@@ -44,5 +67,6 @@ export default function App() {
       <Route path="/404" element={<NotFound />} />
       <Route path="*" element={<Navigate to="/404" replace />} />
     </Routes>
+  </>
   );
 }

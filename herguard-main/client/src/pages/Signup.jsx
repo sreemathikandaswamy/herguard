@@ -50,11 +50,15 @@ export default function Signup() {
   return (
     <motion.div
       className="glass auth-card"
-      initial={{ opacity: 0, y: 20 }}
-      animate={{ opacity: 1, y: 0 }}
+      initial={{ opacity: 0 }}
+      animate={{ opacity: 1 }}
+      transition={{ duration: 0.3 }}
       style={{ maxWidth: 520 }}
     >
-      <div className="auth-logo">HerGod</div>
+      <Link to="/" className="auth-back-link">
+        ← Back to Home
+      </Link>
+      <div className="auth-logo">HerGuard</div>
       <p className="auth-tagline">Women's Safety & Emergency Support Platform</p>
       <h2 className="auth-heading">Create your account</h2>
       <p className="auth-sub">Your safety journey starts here.</p>

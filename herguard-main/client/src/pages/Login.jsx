@@ -58,7 +58,7 @@ export default function Login() {
 
     if (!sosToken) {
       showToast(
-        'Emergency SOS is not registered on this device. Please create your HerGod account once, then SOS will work without login.',
+        'Emergency SOS is not registered on this device. Please create your HerGuard account once, then SOS will work without login.',
         'error'
       );
       return;
@@ -100,11 +100,14 @@ export default function Login() {
   };
 
   return (
-    <motion.div className="glass auth-card" initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }}>
-      <div className="auth-logo">HerGod</div>
+    <motion.div className="glass auth-card" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 0.3 }}>
+      <Link to="/" className="auth-back-link">
+        ← Back to Home
+      </Link>
+      <div className="auth-logo">HerGuard</div>
       <p className="auth-tagline">Women's Safety & Emergency Support Platform</p>
       <h2 className="auth-heading">Welcome back</h2>
-      <p className="auth-sub">Sign in to your HerGod account</p>
+      <p className="auth-sub">Sign in to your HerGuard account</p>
 
       <form onSubmit={handleSubmit}>
         <Input label="Email Address" type="email" placeholder="priya@email.com" required
@@ -150,7 +153,7 @@ export default function Login() {
             {getSOSSessionToken()}
           </div>
           <p style={{ marginTop: '.55rem', color: 'var(--muted)', fontSize: '.8rem', lineHeight: 1.5 }}>
-            This unique token identifies your registered HerGod account for Emergency SOS.
+            This unique token identifies your registered HerGuard account for Emergency SOS.
             You do not need to sign in to use the SOS button below.
           </p>
         </div>
